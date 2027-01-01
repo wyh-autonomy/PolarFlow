@@ -58,6 +58,11 @@ bash scripts/navtest.sh rl
 
 Each planner generates one trajectory per scene. Both devkits score the same trajectories. Results are saved to `runs/navtest/<stage>/v1.json` and `v2.json`.
 
+## ToDo
+
+- [ ] **Data & Train (SFT)** — Coming soon!
+- [ ] **Train (RL)** — Coming soon!
+
 ## Citation
 
 ```bibtex
